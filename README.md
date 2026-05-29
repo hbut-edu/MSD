@@ -66,7 +66,7 @@
 | 4 | [AgentOps 工业实战：多模型智能体网关部署](<4. AgentOps工业实战：多模型智能体网关部署/instruction.md>) | OpenClaw 与 Hermes 双框架双 Agent 实践、DeepSeek v4 pro 与 Ollama qwen3.6 接入、四个飞书机器人从零配置、四个角色 Skill、Router/Binding 路由、Gateway/MCP 入口观察与优缺点对比 | 240 分钟 |
 | 5 | [Skill 工程实战：智能体能力扩展与工作流沉淀](<5. Skill工程实战：智能体能力扩展与工作流沉淀/instruction.md>) | Skill 概念、组成部分、原神兑换码公开来源抓取、有效期抽取、Agent 挂载、工作流反推 Skill、有无 Skill 对比 | 240 分钟 |
 | 6 | [提示词工程验证、EDD 与 AI 系统安全伦理](<6. 提示词工程验证与评估/instruction.md>) | 提示词样本集、版本管理、Evaluator、批量评估、注入攻击测试、敏感信息脱敏、错误分析与伦理反思 | 300 分钟 |
-| 7 | [Harness 工程与 Agent 安全护栏](<7. Harness工程与Agent安全护栏/instruction.md>) | Skill 能力说明、工具白名单、路径边界、参数校验、失败反馈、审计日志与安全测试 | 240 分钟 |
+| 7 | [Harness 工程与 Agent 安全护栏](<7. Harness工程与Agent安全护栏/instruction.md>) | Skill 软约束与 Harness 硬约束、文件/网络/Shell 三域白名单、路径与参数校验、内容扫描、失败反馈、审计日志、安全测试与真实模型验证 | 300 分钟 |
 | 8 | [编辑中：轻量级异步并发与 Token 成本控制](<%3C编辑中%3E8. 轻量级异步并发与Token成本控制/instruction.md>) | asyncio 并发、超时重试、Token 估算、成本统计、限流器与压测 | 240 分钟 |
 | 9 | [编辑中：多 Agent 状态机协作与工作流编排](<%3C编辑中%3E9. 多Agent状态机协作与工作流编排/instruction.md>) | 程序员/审查员/测试员 Agent、状态机路由、有限重试、流转日志 | 240 分钟 |
 | 10 | [编辑中：AI 应用 API 化与轻量级全栈交付](<%3C编辑中%3E10. AI应用API化与轻量级全栈交付/instruction.md>) | FastAPI、REST 接口、Token 鉴权、前端调用、Skill/API 契约、Docker 本地交付 | 240 分钟 |
