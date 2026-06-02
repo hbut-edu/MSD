@@ -67,9 +67,9 @@
 | 5 | [Skill 工程实战：智能体能力扩展与工作流沉淀](<5. Skill工程实战：智能体能力扩展与工作流沉淀/instruction.md>) | Skill 概念、组成部分、原神兑换码公开来源抓取、有效期抽取、Agent 挂载、工作流反推 Skill、有无 Skill 对比 | 240 分钟 |
 | 6 | [提示词工程验证、EDD 与 AI 系统安全伦理](<6. 提示词工程验证与评估/instruction.md>) | 提示词样本集、版本管理、Evaluator、批量评估、注入攻击测试、敏感信息脱敏、错误分析与伦理反思 | 300 分钟 |
 | 7 | [Harness 工程与 Agent 安全护栏](<7. Harness工程与Agent安全护栏/instruction.md>) | Skill 软约束与 Harness 硬约束、文件/网络/Shell 三域白名单、路径与参数校验、内容扫描、失败反馈、审计日志、安全测试与真实模型验证 | 300 分钟 |
-| 8 | [编辑中：轻量级异步并发与 Token 成本控制](<%3C编辑中%3E8. 轻量级异步并发与Token成本控制/instruction.md>) | asyncio 并发、超时重试、Token 估算、成本统计、限流器与压测 | 240 分钟 |
-| 9 | [编辑中：多 Agent 状态机协作与工作流编排](<%3C编辑中%3E9. 多Agent状态机协作与工作流编排/instruction.md>) | 程序员/审查员/测试员 Agent、状态机路由、有限重试、流转日志 | 240 分钟 |
-| 10 | [编辑中：AI 应用 API 化与轻量级全栈交付](<%3C编辑中%3E10. AI应用API化与轻量级全栈交付/instruction.md>) | FastAPI、REST 接口、Token 鉴权、前端调用、Skill/API 契约、Docker 本地交付 | 240 分钟 |
+| 8 | [编辑中：Agent 运行时治理：异步并发、超时重试与 Token 预算控制](<%3C编辑中%3E8. 轻量级异步并发与Token成本控制/instruction.md>) | 运行时策略、并发上限、超时重试、短窗口 Token 预算、JSONL 日志、pytest 与 Docker 复现 | 300 分钟 |
+| 9 | [编辑中：多 Agent 状态机协作与工作流编排](<%3C编辑中%3E9. 多Agent状态机协作与工作流编排/instruction.md>) | Goal Contract、Planner/Programmer/Reviewer/Tester、Checkpoint、失败出口、状态转移日志与自动化测试 | 300 分钟 |
+| 10 | [编辑中：AI 应用 API 化与轻量级全栈交付](<%3C编辑中%3E10. AI应用API化与轻量级全栈交付/instruction.md>) | FastAPI、环境变量鉴权、命令行与前端验证、Skill/API 契约、smoke test、Docker 本地交付 | 300 分钟 |
 
 ## 文件约定
 
@@ -110,3 +110,4 @@
 - 更新模型、SDK、平台控制台或命令行工具时，应同步检查实验步骤、截图描述和 FAQ。
 - 生成课件、演示网页或示例代码后，优先放入对应主题的 `附件/`。
 - 发布给学生前，建议检查 Markdown 链接、代码块闭合、评分标准和安全提示是否完整。
+- 第8-10章发布前应按手册在 macOS、Linux、Windows 至少各跑通一条必做路径；跑不通的问题应反馈回对应 `instruction.md` 或评分文档。
