@@ -52,7 +52,7 @@
 │   ├── instruction.md
 │   ├── 实验报告提交及评分标准.md
 │   └── 附件/
-└── 99. 自由创意智能体项目开发/
+└── 99. Vibe Coding，基于AI智能体的人工智能项目开发/
     ├── instruction.md
     ├── 实验报告提交及评分标准.md
     └── 附件/
@@ -74,7 +74,7 @@
 | 08 | [真实大模型 Token 成本控制：上下文治理、任务拆分与轻量并发](<08. 轻量级异步并发与Token成本控制/instruction.md>) | 真实模型接入、上下文 Token 成本、单 Agent 与拆分任务对比、预算拒绝、轻量并发、JSONL 成本日志、pytest 与 Docker 复现 | 300 分钟 |
 | 09 | [多 Agent 状态机协作与工作流编排](<09. 多Agent状态机协作与工作流编排/instruction.md>) | Goal Contract、Planner/Programmer/Reviewer/Tester、Checkpoint、失败出口、状态转移日志与自动化测试 | 300 分钟 |
 | 10 | [AI 应用 API 化与轻量级全栈交付](<10. AI应用API化与轻量级全栈交付/instruction.md>) | FastAPI、环境变量鉴权、命令行与前端验证、Skill/API 契约、smoke test、Docker 本地交付 | 300 分钟 |
-| 99 | [自由创意智能体项目开发](<99. 自由创意智能体项目开发/instruction.md>) | 自选创意项目、真实大模型接入、智能体工具调用、MCP 风格工具契约、检索增强、安全护栏、词元成本、conda 与 Docker 环境复现、综合报告与演示证据 | 综合实验 |
+| 99 | [Vibe Coding，基于AI智能体的人工智能项目开发](<99. Vibe Coding，基于AI智能体的人工智能项目开发/instruction.md>) | 自选人工智能项目、AI 编程智能体辅助开发、真实大模型接入、智能体工具调用、MCP 风格工具契约、检索增强、安全护栏、词元成本、conda 与 Docker 环境复现、综合报告与演示证据 | 综合实验 |
 
 ## 文件约定
 
@@ -108,11 +108,3 @@
 - FastAPI、Uvicorn、Docker、`asyncio`、限流与压测脚本。
 
 具体版本、安装方式和验证命令以各主题 `instruction.md` 中的要求为准。
-
-## 教学维护建议
-
-- 新增主题时，建议同步创建 `instruction.md`、`实验报告提交及评分标准.md` 和 `附件/`。
-- 更新模型、SDK、平台控制台或命令行工具时，应同步检查实验步骤、截图描述和 FAQ。
-- 生成课件、演示网页或示例代码后，优先放入对应主题的 `附件/`。
-- 发布给学生前，建议检查 Markdown 链接、代码块闭合、评分标准和安全提示是否完整。
-- 第8-10章发布前应按手册在 macOS、Linux、Windows 至少各跑通一条必做路径；跑不通的问题应反馈回对应 `instruction.md` 或评分文档。
