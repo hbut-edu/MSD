@@ -35,6 +35,7 @@ For student-facing `short-term/*.md`:
 - `提交期.md` is a separate self-chosen project delivery phase of no less than 4 weeks, not a 4-hour cleanup step. Final submission format is fixed: two weekly journals, one final report, and one defense PPT; repository assets such as README, PROCESS, docs, process, and evidence are evidence sources to be summarized or indexed in those four submitted files, not extra submitted file categories.
 - `附录.md` should support both D01-D11 and 提交期 with reusable checks, templates, and troubleshooting.
 - `arena-lite-参考规格.md` is the student-facing D06 reference spec and should stay in `short-term/` root unless the public packaging contract changes.
+- `arena-lite-reference/` is the student-facing reference implementation for the follow-along arena-lite project and should stay in `short-term/` root unless the public packaging contract changes. It is for comparison, troubleshooting, and boundary understanding, not a student submission answer.
 - `00-学习方式.html` is the student-facing import demo for `00-学习方式.md` and should stay in `short-term/` root unless the public packaging contract changes.
 - `short-term/README.md` is a thin student entrypoint. Maintainer routing, legacy handbooks, retest plans, internal demos, scratch work, and audit records stay under `short-term/控制文档/`.
 
